@@ -5,7 +5,7 @@
 **Replace the tools you pay for with suitable free/open-source options, test them on your real work, then decide whether to cancel.**
 
 <!-- catalog-summary:start -->
-**219 candidates · 54 categories · 204 open-source projects · 13 proprietary free-tier/built-in candidates · 2 source-available candidates**
+**220 candidates · 54 categories · 204 open-source projects · 14 proprietary free-tier/built-in candidates · 2 source-available candidates**
 <!-- catalog-summary:end -->
 
 **Also included: 1,346 searchable upstream leads across 84 upstream tags and 48 international research sources.** Upstream leads are unreviewed, may overlap curated products, and are counted separately.
@@ -134,7 +134,7 @@ These are starting candidates, not a runtime-tested ranking. [Each catalog row](
 | [Privacy and security](docs/CATALOG.en.md#privacy-security) | 3 | Cryptomator（桌面版）, ClamAV, Portmaster |
 | [Remote access and device management](docs/CATALOG.en.md#remote-access) | 3 | RustDesk, Apache Guacamole, MeshCentral |
 | [Feeds and reference management](docs/CATALOG.en.md#rss-reference) | 4 | FreshRSS, RSS Guard, Zotero |
-| [Download managers, acceleration and video downloads](docs/CATALOG.en.md#download-managers) | 8 | Varia, Gopeed, Video Downloader Legal |
+| [Download managers, acceleration and video downloads](docs/CATALOG.en.md#download-managers) | 9 | Varia, Gopeed, Video Downloader Legal |
 <!-- catalog-categories:end -->
 
 Counts use unique product IDs and one primary category per entry. Platforms, article mentions and forum comments are not extra products. The open-source count includes engines, setup-heavy projects and products that may charge for official binaries; it is **not a count of free one-click downloads**. Pearcleaner has a Commons Clause restriction and paused maintenance, so it is counted as source-available, not open source. Proprietary free tiers retain their limits.

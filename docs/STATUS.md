@@ -5,7 +5,7 @@ Version: v0.1.0-alpha · Status checked: 2026-11-14 · Dataset updated: 2026-11-
 | 項目 / Item | 狀態 / Status |
 |---|---|
 | Spec、Skill、繁中／英文說明 / Specification, Skill and bilingual docs | 完成 / Complete |
-| 產品資料 / Product snapshot | 219 個候選、54 大類、105 組條件對照 / 219 candidates, 54 categories, 105 conditional mappings |
+| 產品資料 / Product snapshot | 220 個候選、54 大類、105 組條件對照 / 220 candidates, 54 categories, 105 conditional mappings |
 | 文章、目錄與社群 / Research sources | 48 筆、7 語系，含錄影／下載與先前 ArtCraft 官方文件；保留舊 11 篇文章及 7 筆社群紀錄 / 48 sources across 7 language labels, including recording/download and earlier ArtCraft official documents; legacy research retained |
 | 廣域索引 / Broad discovery | 1,346 個去重上游項目、84 個上游分類；全部未逐項查核 / 1,346 unique upstream leads, 84 tags; individually unreviewed |
 | 離線搜尋、手動匯入與報告 / Offline search, manual import and reports | 已實作並以虛構資料驗證 / Implemented, tested with synthetic data |
@@ -14,7 +14,7 @@ Version: v0.1.0-alpha · Status checked: 2026-11-14 · Dataset updated: 2026-11-
 | Agent 情境 / Agent scenario | Mac 錄影後製與 IDM 替代：獨立 Agent 使用離線快照，保留費用、繁中、beta 與待開發整合條件 / Independent offline scenario retained cost, locale, beta and proposed-integration conditions |
 | macOS 收集器 / macOS collector | metadata 測資通過；真機未測 / Synthetic metadata tests passed; device testing pending |
 | Windows 收集器 / Windows collector | 已實作；原生 PowerShell 語法與真機未測 / Implemented; native PowerShell parsing and device tests pending |
-| 第三方工具工作流 / Third-party workflows | 全部尚未實測 / None runtime-tested |
+| 第三方工具工作流 / Third-party workflows | 部分下載工具通過控制環境驗證；社群網站實際下載待測 / Selected download tools passed controlled checks; live social downloads pending |
 | GitHub 公開發布 / Public GitHub publication | v0.1.0-alpha 原始碼公開 / v0.1.0-alpha source published |
 
 ## 重現 / Reproduce
@@ -133,3 +133,10 @@ O01 is complete: bilingual specification, README links and two GitHub issue temp
 - 雙語指南列出商店入口、Youwee 手動安裝方式及各平台限制。查核官方資料，實際下載尚未測試。 / Bilingual guides link to official stores, document Youwee’s manual installation and describe platform limits. Official sources were reviewed. Actual downloads have yet to be tested.
 
 [繁中安裝指南](research/recording-downloads.md#社群影音下載外掛) · [English installation guide](research/recording-downloads.en.md#social-media-download-extensions)
+
+## 2026-11-14 社群下載驗證與 Facebook 免費額度修正 / Social download checks and Facebook free-tier correction
+
+- 依 Chrome 正式安裝包修正 SortFeed 免費額度為每天 5 次，新增 phamhoa 的免費 Facebook 外掛。 / Corrected SortFeed to five free downloads per day based on its official Chrome package and added phamhoa’s free Facebook extension.
+- Firefox 安裝四款簽章套件。Video Downloader Legal、Instagram Downloader 通過控制環境實際下載。yt-dlp 通過本機 MP4、HLS 與 W3C 公開影片下載。三站正式頁面的影片檔案下載待測。 / Installed four signed Firefox packages. Video Downloader Legal and Instagram Downloader passed controlled downloads. yt-dlp passed local MP4, HLS and public W3C video downloads. Live social platform file downloads are pending.
+
+[繁中驗證紀錄](research/recording-downloads.md#社群下載驗證紀錄) · [English verification record](research/recording-downloads.en.md#social-media-download-verification)

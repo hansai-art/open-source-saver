@@ -61,8 +61,8 @@ def main():
         title = '開源與免費軟體清單' if zh else 'Open-source and free software catalog'
         summary = (f"**{len(products)} 個候選 · {len(categories)} 大類 · {kinds['open-source']} 個開源專案 · {kinds['proprietary']} 個非開源免費版／內建候選 · {kinds['source-available']} 個原始碼可見候選**" if zh else
                    f"**{len(products)} candidates · {len(categories)} categories · {kinds['open-source']} open-source projects · {kinds['proprietary']} proprietary free-tier/built-in candidates · {kinds['source-available']} source-available candidate{'s' if kinds['source-available'] != 1 else ''}**")
-        note = (f"資料集更新：{catalog['checked_on']}；個別查核日見各列。包含引擎與需設定項目，不代表全部可免費一鍵安裝；工作流與繁中品質未實測。" if zh else
-                f"Dataset updated: {catalog['checked_on']}; individual review dates remain in each row. Includes engines and setup-heavy projects, not all free one-click downloads. Workflows and Chinese quality untested.")
+        note = (f"資料集更新：{catalog['checked_on']}；個別查核日見各列。包含引擎與需設定項目，不代表全部可免費一鍵安裝；工作流驗證範圍見個別查核紀錄，繁中品質尚未實測。" if zh else
+                f"Dataset updated: {catalog['checked_on']}; individual review dates remain in each row. Includes engines and setup-heavy projects, not all free one-click downloads. See individual verification notes for workflow test scope. Chinese-language quality remains untested.")
         lines = ['# ' + title, '', '[繁體中文](CATALOG.zh-TW.md) · [English](CATALOG.en.md)', '', summary, '', note, '',
                  '[Alternatives](ALTERNATIVES.' + lang + '.md) · [Research](RESEARCH.md) · [Sources](SOURCES.md) · [Forums](FORUMS.md) · [JSON](../data/products.json) · [Contribute](../CONTRIBUTING.md)', '']
         table = ['| 分類 | 數量 | 例子 |' if zh else '| Category | Count | Examples |', '|---|---:|---|']

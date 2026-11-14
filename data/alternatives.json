@@ -1764,12 +1764,13 @@
       ],
       "year_suffix": false,
       "targets": [
+        "free-facebook-video-downloader-phamhoa",
         "free-facebook-video-downloader-sortfeed",
         "oss-youwee",
         "oss-yt-dlp"
       ],
-      "zh_note": "桌面 Chrome 可在 Facebook 頁面下載支援的貼文影片、Reels 與 Watch。yt-dlp 可用來處理影片網址。",
-      "en_note": "On desktop Chrome, save supported feed videos, Reels and Watch videos from the Facebook page. yt-dlp can handle supported video URLs.",
+      "zh_note": "桌面 Chrome 先看 phamhoa 的免費貼文影片與 Reels 外掛。需要繁中或 Watch 可試 SortFeed 版，每天 5 次免費下載，相簿批次另看付費方案。也可用 yt-dlp 處理支援的影片網址。",
+      "en_note": "Start with phamhoa’s free desktop Chrome extension for feed videos and Reels. Use SortFeed for Traditional Chinese or Watch, with five free downloads per day. Check the paid plan for album batches. yt-dlp also handles supported video URLs.",
       "relationship_status": "conditional-candidates-not-workflow-tested"
     },
     {

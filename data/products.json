@@ -8699,6 +8699,53 @@
       "runtime_tested": false
     },
     {
+      "id": "free-facebook-video-downloader-phamhoa",
+      "name": "Video Downloader for Facebook - Reels & HD MP4 (phamhoa)",
+      "keywords": [
+        "Facebook 下載器",
+        "Facebook 下載",
+        "Facebook 下載外掛",
+        "Facebook 影片下載",
+        "Facebook Reels 下載",
+        "FB 下載器",
+        "FB 影片下載",
+        "Facebook downloader",
+        "Facebook video downloader",
+        "影片下載外掛",
+        "瀏覽器外掛",
+        "video downloader extension",
+        "Chrome"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "delivery": "extension",
+      "category": "download-managers",
+      "url": "https://chromewebstore.google.com/detail/video-downloader-for-face/hhakiinbnbpffdhegefcdaoiiacincog",
+      "download_url": "https://chromewebstore.google.com/detail/video-downloader-for-face/hhakiinbnbpffdhegefcdaoiiacincog",
+      "sources": [
+        "https://chromewebstore.google.com/detail/video-downloader-for-face/hhakiinbnbpffdhegefcdaoiiacincog",
+        "https://gist.github.com/ph4mHoa/6a312bc2c9103c1a4855286ee1789a0e"
+      ],
+      "cost": "freeware; not open-source",
+      "license": "see-upstream",
+      "source_type": "proprietary",
+      "zh_tw": "Traditional-Chinese-not-in-package-0.2.1",
+      "evidence": "official-docs-reviewed",
+      "checked_on": "2026-11-14",
+      "runtime_tested": false,
+      "zh": {
+        "use": "在桌面 Chrome 將 Facebook 動態消息的影片或 Reels 存成含聲音的 MP4。",
+        "limits": "商店標示免費、無廣告、無須另開帳號。檢查 0.2.1 安裝包，未見下載額度或付費程式，實際下載尚未測試。畫質取決於來源，進行中的直播無法下載。安裝包未含繁中介面。"
+      },
+      "en": {
+        "use": "Save Facebook feed videos or Reels as MP4 with audio in desktop Chrome.",
+        "limits": "The store lists free, ad-free use without a separate account. No download meter or payment code was found in package 0.2.1. Actual downloads are untested. Quality depends on the source, and ongoing livestreams are unsupported. The package has no Traditional Chinese UI."
+      }
+    },
+    {
       "id": "free-facebook-video-downloader-sortfeed",
       "name": "Facebook Video Downloader - HD Reels & MP4",
       "keywords": [
@@ -8726,19 +8773,20 @@
       "download_url": "https://chromewebstore.google.com/detail/facebook-video-downloader/pecoipmnplfbbdaoohemjkobbhgdbhnm",
       "sources": [
         "https://chromewebstore.google.com/detail/facebook-video-downloader/pecoipmnplfbbdaoohemjkobbhgdbhnm",
-        "https://sortfeed.app/facebook-video-downloader/"
+        "https://sortfeed.app/facebook-video-downloader/",
+        "https://sortfeed.app/pricing/facebook-video-downloader/"
       ],
-      "cost": "freeware; not open-source",
+      "cost": "limited free tier; proprietary",
       "license": "see-upstream",
       "source_type": "proprietary",
       "zh_tw": "store-lists-Chinese-Taiwan; quality-untested",
       "zh": {
         "use": "在桌面 Chrome 儲存 Facebook 貼文影片、Reels 或 Watch 影片為 MP4，也能儲存支援的照片與相簿。",
-        "limits": "商店標示免費、無廣告，並列出台灣中文。HD／SD 取決於來源。開發者揭露外掛會處理網站內容。商店說明以個人使用為範圍，素材是否可商用需另外確認。"
+        "limits": "正式安裝包 1.10.31.0 的額度程式確認每天 5 次免費下載。官網付費方案列出相簿批次和 HD／SD 選擇。商店列出台灣中文。畫質取決於來源，外掛會處理網站內容。"
       },
       "en": {
         "use": "Save Facebook feed videos, Reels or Watch videos as MP4 in desktop Chrome. Supported photos and albums can also be saved.",
-        "limits": "The store lists free, ad-free use and Traditional Chinese (Taiwan). Available HD/SD choices depend on the source. The developer discloses handling website content. The store describes personal use; verify media rights separately for commercial work."
+        "limits": "Quota logic in official package 1.10.31.0 confirms five free downloads per day. The paid plan lists album batches and the HD/SD picker. The store lists Traditional Chinese (Taiwan). Quality depends on the source, and the extension handles website content."
       },
       "category": "download-managers",
       "evidence": "official-docs-reviewed",
@@ -8900,5 +8948,5 @@
       "runtime_tested": false
     }
   ],
-  "checked_on_note": "Dataset update date only; individual product review dates are retained. Third-party workflows remain untested."
+  "checked_on_note": "Dataset update date only; individual product review dates are retained. Third-party workflow test scope is documented in the research notes."
 }

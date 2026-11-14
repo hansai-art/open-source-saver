@@ -5,7 +5,7 @@
 **把你正在付費的工具換成合適的免費／開源方案，先用自己的工作試一次，再決定是否取消訂閱。**
 
 <!-- catalog-summary:start -->
-**219 個候選 · 54 大類 · 204 個開源專案 · 13 個非開源免費版／內建候選 · 2 個原始碼可見候選**
+**220 個候選 · 54 大類 · 204 個開源專案 · 14 個非開源免費版／內建候選 · 2 個原始碼可見候選**
 <!-- catalog-summary:end -->
 
 **另有 1,346 筆可離線搜尋的上游線索、84 個上游分類，以及 48 筆國內外研究來源。** 上游線索尚未逐項查核，與工具目錄可能重疊，數量分開計算。
@@ -147,7 +147,7 @@ CompressO 由 Hans 推薦好用，官方文件已查核，本專案未實測。�
 | [隱私與安全防護](docs/CATALOG.zh-TW.md#privacy-security) | 3 | Cryptomator（桌面版）、ClamAV、Portmaster |
 | [遠端桌面與設備管理](docs/CATALOG.zh-TW.md#remote-access) | 3 | RustDesk、Apache Guacamole、MeshCentral |
 | [資訊訂閱與文獻管理](docs/CATALOG.zh-TW.md#rss-reference) | 4 | FreshRSS、RSS Guard、Zotero |
-| [下載管理、加速與影片下載](docs/CATALOG.zh-TW.md#download-managers) | 8 | Varia、Gopeed、Video Downloader Legal |
+| [下載管理、加速與影片下載](docs/CATALOG.zh-TW.md#download-managers) | 9 | Varia、Gopeed、Video Downloader Legal |
 <!-- catalog-categories:end -->
 
 **數字怎麼算？** 以 `data/products.json` 的不重複產品 ID 計數，每個產品只列一個主要分類。文章提到的名稱、論壇留言、同一工具的不同平台不重複加總。開源專案包括部分引擎、需設定的工具，以及可能另售官方安裝包的產品；**開源數量不等於免費免設定下載數量**。Pearcleaner 附 Commons Clause 且維護暫停，歸為原始碼可見，不算入開源數。免費非開源也會註明免費版與功能限制。
