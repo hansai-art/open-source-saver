@@ -1725,7 +1725,79 @@
       "zh_note": "多連線檔案下載可試 Varia／Gopeed；Varia 含影片解析，Gopeed 最新 YouTube 外掛需 2.0 beta。站方支援與實際加速需測試。",
       "en_note": "Trial Varia/Gopeed for multi-connection file downloads. Varia integrates video extraction; the latest Gopeed YouTube extension needs 2.0 beta. Test site support and actual speed.",
       "relationship_status": "conditional-candidates-not-workflow-tested"
+    },
+    {
+      "id": "youtube-video-download",
+      "name": "YouTube 影片下載 / YouTube video downloads",
+      "aliases": [
+        "YouTube 下載器",
+        "YouTube 下載",
+        "YouTube 影片下載",
+        "YouTube 下載外掛",
+        "YouTube downloader",
+        "YouTube video downloader"
+      ],
+      "year_suffix": false,
+      "targets": [
+        "oss-video-downloader-legal",
+        "free-video-downloadhelper",
+        "oss-youwee",
+        "oss-yt-dlp"
+      ],
+      "zh_note": "Firefox 先看免費開源的 Video Downloader Legal，Video DownloadHelper 另有進階串流免費額度。Chrome 可搭配 Youwee 桌面程式與手動安裝的外掛。",
+      "en_note": "Start with the free open-source Video Downloader Legal in Firefox. Video DownloadHelper has a free advanced-stream quota. For Chrome, use the manually installed Youwee extension with its desktop app.",
+      "relationship_status": "conditional-candidates-not-workflow-tested"
+    },
+    {
+      "id": "facebook-video-download",
+      "name": "Facebook 影片下載 / Facebook video downloads",
+      "aliases": [
+        "Facebook 下載器",
+        "Facebook 下載",
+        "Facebook 影片下載",
+        "Facebook 下載外掛",
+        "Facebook Reels 下載",
+        "FB 下載器",
+        "FB 影片下載",
+        "Facebook downloader",
+        "Facebook video downloader"
+      ],
+      "year_suffix": false,
+      "targets": [
+        "free-facebook-video-downloader-sortfeed",
+        "oss-youwee",
+        "oss-yt-dlp"
+      ],
+      "zh_note": "桌面 Chrome 可在 Facebook 頁面下載支援的貼文影片、Reels 與 Watch。yt-dlp 可用來處理影片網址。",
+      "en_note": "On desktop Chrome, save supported feed videos, Reels and Watch videos from the Facebook page. yt-dlp can handle supported video URLs.",
+      "relationship_status": "conditional-candidates-not-workflow-tested"
+    },
+    {
+      "id": "instagram-media-download",
+      "name": "Instagram 影音下載 / Instagram media downloads",
+      "aliases": [
+        "Instagram 下載器",
+        "Instagram 下載",
+        "Instagram 影片下載",
+        "Instagram 下載外掛",
+        "Instagram Reels 下載",
+        "IG 下載器",
+        "IG 下載",
+        "IG 影片下載",
+        "IG Reels 下載",
+        "Instagram downloader",
+        "Instagram video downloader"
+      ],
+      "year_suffix": false,
+      "targets": [
+        "oss-instagram-downloader-konka",
+        "oss-youwee",
+        "oss-yt-dlp"
+      ],
+      "zh_note": "Chrome 和 Firefox 商店提供同一款外掛，適合貼文照片、影片與輪播。Reels 或限動先測單一連結，yt-dlp 也可處理支援的影片網址。",
+      "en_note": "Chrome and Firefox distribute the same extension for post photos, videos and carousels. Trial individual Reels or Stories first. yt-dlp also handles supported video URLs.",
+      "relationship_status": "conditional-candidates-not-workflow-tested"
     }
   ],
-  "checked_on": "2026-10-09"
+  "checked_on": "2026-11-14"
 }

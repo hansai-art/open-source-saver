@@ -5,12 +5,12 @@
 **把你正在付費的工具換成合適的免費／開源方案，先用自己的工作試一次，再決定是否取消訂閱。**
 
 <!-- catalog-summary:start -->
-**213 個候選 · 54 大類 · 200 個開源專案 · 11 個非開源免費版／內建候選 · 2 個原始碼可見候選**
+**219 個候選 · 54 大類 · 204 個開源專案 · 13 個非開源免費版／內建候選 · 2 個原始碼可見候選**
 <!-- catalog-summary:end -->
 
 **另有 1,346 筆可離線搜尋的上游線索、84 個上游分類，以及 48 筆國內外研究來源。** 上游線索尚未逐項查核，與工具目錄可能重疊，數量分開計算。
 
-目前工具從 **78 → 204（2.62 倍）**、領域 **18 → 54（3 倍）**、原軟體對照 **20 → 102 組**。 [研究方法與統計](docs/RESEARCH.md)
+從早期的 **78 個工具、18 大類、20 組對照** 擴充至今。 [研究方法與統計](docs/RESEARCH.md)
 
 **你不必一次換掉所有工具。** 開源省錢管家把常見付費工具、免費／開源候選、中文狀態、平台限制與下載入口放在一起，讓你先找到最值得試的一筆。
 
@@ -72,7 +72,7 @@ CompressO 由 Hans 推薦好用，官方文件已查核，本專案未實測。�
 | Acronis、TeamViewer、Postman | restic／Kopia、RustDesk、Bruno／Hoppscotch | 先試還原、連線、API 集合與團隊協作 |
 | 個人記帳、文獻、RSS | GnuCash／Actual、Zotero、FreshRSS | 資料匯入、雲端同步與儲存費分開看 |
 
-[查看全部 102 組條件對照](docs/ALTERNATIVES.zh-TW.md)。候選不是已實測的全功能替代。
+[查看全部條件對照](docs/ALTERNATIVES.zh-TW.md)。候選不是已實測的全功能替代。
 
 ## 先解決你每天會用的錄影、截圖與語音需求
 
@@ -85,6 +85,7 @@ CompressO 由 Hans 推薦好用，官方文件已查核，本專案未實測。�
 | 訪談逐字稿／Otter、Descript | noScribe、Vibe、Buzz；會議摘要另看 Meetily Community | 說話者分段、轉錄時間、字幕匯出；不能把轉錄當成文字剪輯 |
 | 做字幕、配音與音訊整理 | Subtitle Edit、Audacity；TTS 另看專區 | 字幕時間軸、聲音模型授權；TTS 引擎可能需要設定 |
 | 合併、分割 PDF／Acrobat 的部分用途 | PDFsam Basic；Windows 可看 PDF24 Creator | 拆合頁面與正文編輯是兩件事；SumatraPDF 主要是閱讀器 |
+| 下載 YouTube、Facebook、Instagram 影片 | [免費下載外掛與安裝方式](docs/research/recording-downloads.md#社群影音下載外掛) | YouTube 可用 Firefox 外掛，Facebook 與 Instagram 有 Chrome 商店版。多站共用可看 Youwee。 |
 
 以上是**優先查看的候選，不是已由本專案實測的排行榜**。每款的官方入口、平台、免費範圍、用途與限制都在 [完整清單](docs/CATALOG.zh-TW.md)。
 
@@ -146,7 +147,7 @@ CompressO 由 Hans 推薦好用，官方文件已查核，本專案未實測。�
 | [隱私與安全防護](docs/CATALOG.zh-TW.md#privacy-security) | 3 | Cryptomator（桌面版）、ClamAV、Portmaster |
 | [遠端桌面與設備管理](docs/CATALOG.zh-TW.md#remote-access) | 3 | RustDesk、Apache Guacamole、MeshCentral |
 | [資訊訂閱與文獻管理](docs/CATALOG.zh-TW.md#rss-reference) | 4 | FreshRSS、RSS Guard、Zotero |
-| [下載管理、加速與影片下載](docs/CATALOG.zh-TW.md#download-managers) | 2 | Varia、Gopeed |
+| [下載管理、加速與影片下載](docs/CATALOG.zh-TW.md#download-managers) | 8 | Varia、Gopeed、Video Downloader Legal |
 <!-- catalog-categories:end -->
 
 **數字怎麼算？** 以 `data/products.json` 的不重複產品 ID 計數，每個產品只列一個主要分類。文章提到的名稱、論壇留言、同一工具的不同平台不重複加總。開源專案包括部分引擎、需設定的工具，以及可能另售官方安裝包的產品；**開源數量不等於免費免設定下載數量**。Pearcleaner 附 Commons Clause 且維護暫停，歸為原始碼可見，不算入開源數。免費非開源也會註明免費版與功能限制。

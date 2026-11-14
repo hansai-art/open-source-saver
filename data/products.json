@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-10-20",
+  "checked_on": "2026-11-14",
   "products": [
     {
       "id": "oss-001",
@@ -8606,6 +8606,298 @@
         "limits": "The project README lists macOS 26.3+ while the Taiwan App Store lists 26.0+, so compatibility wording differs. The App Store download is free with optional in-app purchases; older macOS versions are unsupported."
       },
       "source_type": "open-source"
+    },
+    {
+      "id": "oss-video-downloader-legal",
+      "name": "Video Downloader Legal",
+      "keywords": [
+        "YouTube 下載器",
+        "YouTube 下載",
+        "YouTube 下載外掛",
+        "YouTube Shorts",
+        "YouTube downloader",
+        "YouTube video downloader",
+        "影片下載外掛",
+        "瀏覽器外掛",
+        "video downloader extension",
+        "Firefox"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "android"
+      ],
+      "delivery": "extension",
+      "url": "https://github.com/aspidovss/video-downloader-legal",
+      "download_url": "https://addons.mozilla.org/en-US/firefox/addon/video-downloader-legal/",
+      "sources": [
+        "https://addons.mozilla.org/en-US/firefox/addon/video-downloader-legal/",
+        "https://github.com/aspidovss/video-downloader-legal",
+        "https://github.com/aspidovss/video-downloader-legal/releases/tag/v1.6.8"
+      ],
+      "cost": "free and open-source",
+      "license": "MIT + third-party components",
+      "source_type": "open-source",
+      "zh_tw": "Simplified-Chinese-listed; Traditional-Chinese-not-listed",
+      "zh": {
+        "use": "在 Firefox 下載 YouTube 影片、Shorts 或音訊，可選頁面提供的格式和畫質。",
+        "limits": "Firefox 桌面版及 Android 可從官方外掛商店安裝，無須另裝桌面程式。需要所有網站的存取權，站方改版可能影響下載，部分影片會改用即時錄製。官方有簡中介面，未列繁中。"
+      },
+      "en": {
+        "use": "Save YouTube videos, Shorts or audio in Firefox, with the available format and quality choices.",
+        "limits": "The official store lists desktop and Android Firefox. No helper app is needed. Requires access to all sites. Site changes can affect downloads, and some videos fall back to real-time recording. Simplified Chinese is listed; Traditional Chinese is unlisted."
+      },
+      "category": "download-managers",
+      "evidence": "official-docs-reviewed",
+      "checked_on": "2026-11-14",
+      "runtime_tested": false
+    },
+    {
+      "id": "free-video-downloadhelper",
+      "name": "Video DownloadHelper",
+      "keywords": [
+        "YouTube 下載器",
+        "YouTube 下載",
+        "YouTube 下載外掛",
+        "YouTube downloader",
+        "YouTube video downloader",
+        "影片下載外掛",
+        "瀏覽器外掛",
+        "video downloader extension",
+        "Firefox"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "delivery": "extension",
+      "url": "https://www.downloadhelper.net/",
+      "download_url": "https://addons.mozilla.org/en-US/firefox/addon/video-downloadhelper/",
+      "sources": [
+        "https://addons.mozilla.org/en-US/firefox/addon/video-downloadhelper/",
+        "https://help.downloadhelper.net/article/29-non-premium-restrictions",
+        "https://help.downloadhelper.net/article/9-q-a",
+        "https://help.downloadhelper.net/article/21-about-v10"
+      ],
+      "cost": "limited free tier; proprietary",
+      "license": "Custom License",
+      "source_type": "proprietary",
+      "zh_tw": "extension-ui-unverified",
+      "zh": {
+        "use": "用桌面 Firefox 外掛儲存 YouTube 及其他可偵測的網頁影片。",
+        "limits": "YouTube 請使用 Firefox 版，Chrome 版不支援。V10 無須搭配桌面程式。單一媒體檔免費不限次數，需合併的進階串流安裝後給 3 次，之後每 2 小時 1 次。外掛繁中介面待查。"
+      },
+      "en": {
+        "use": "Use the desktop Firefox extension to save YouTube and other detected web videos.",
+        "limits": "Use Firefox for YouTube. The Chrome edition excludes YouTube. V10 needs no companion app. Direct files are free with no quota. Advanced streams start with three free downloads and then allow one every two hours. Traditional Chinese extension UI is unverified."
+      },
+      "category": "download-managers",
+      "evidence": "official-docs-reviewed",
+      "checked_on": "2026-11-14",
+      "runtime_tested": false
+    },
+    {
+      "id": "free-facebook-video-downloader-sortfeed",
+      "name": "Facebook Video Downloader - HD Reels & MP4",
+      "keywords": [
+        "Facebook 下載器",
+        "Facebook 下載",
+        "Facebook 下載外掛",
+        "Facebook 影片下載",
+        "Facebook Reels 下載",
+        "FB 下載器",
+        "FB 影片下載",
+        "Facebook downloader",
+        "Facebook video downloader",
+        "影片下載外掛",
+        "瀏覽器外掛",
+        "video downloader extension",
+        "Chrome"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "delivery": "extension",
+      "url": "https://sortfeed.app/facebook-video-downloader/",
+      "download_url": "https://chromewebstore.google.com/detail/facebook-video-downloader/pecoipmnplfbbdaoohemjkobbhgdbhnm",
+      "sources": [
+        "https://chromewebstore.google.com/detail/facebook-video-downloader/pecoipmnplfbbdaoohemjkobbhgdbhnm",
+        "https://sortfeed.app/facebook-video-downloader/"
+      ],
+      "cost": "freeware; not open-source",
+      "license": "see-upstream",
+      "source_type": "proprietary",
+      "zh_tw": "store-lists-Chinese-Taiwan; quality-untested",
+      "zh": {
+        "use": "在桌面 Chrome 儲存 Facebook 貼文影片、Reels 或 Watch 影片為 MP4，也能儲存支援的照片與相簿。",
+        "limits": "商店標示免費、無廣告，並列出台灣中文。HD／SD 取決於來源。開發者揭露外掛會處理網站內容。商店說明以個人使用為範圍，素材是否可商用需另外確認。"
+      },
+      "en": {
+        "use": "Save Facebook feed videos, Reels or Watch videos as MP4 in desktop Chrome. Supported photos and albums can also be saved.",
+        "limits": "The store lists free, ad-free use and Traditional Chinese (Taiwan). Available HD/SD choices depend on the source. The developer discloses handling website content. The store describes personal use; verify media rights separately for commercial work."
+      },
+      "category": "download-managers",
+      "evidence": "official-docs-reviewed",
+      "checked_on": "2026-11-14",
+      "runtime_tested": false
+    },
+    {
+      "id": "oss-instagram-downloader-konka",
+      "name": "Media Resources Enhancer / Instagram Downloader",
+      "keywords": [
+        "Instagram 下載器",
+        "Instagram 下載",
+        "Instagram 下載外掛",
+        "Instagram 影片下載",
+        "Instagram Reels 下載",
+        "IG 下載器",
+        "IG 下載",
+        "IG 影片下載",
+        "IG Reels 下載",
+        "Instagram downloader",
+        "Instagram video downloader",
+        "影片下載外掛",
+        "瀏覽器外掛",
+        "video downloader extension",
+        "Chrome",
+        "Firefox"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "android"
+      ],
+      "delivery": "extension",
+      "url": "https://github.com/TheKonka/instagram-download-browser-extension",
+      "download_url": "https://chromewebstore.google.com/detail/media-resources-enhancer/oejjpeobjicdpgaijialfpfcbdnanajk",
+      "sources": [
+        "https://github.com/TheKonka/instagram-download-browser-extension",
+        "https://chromewebstore.google.com/detail/media-resources-enhancer/oejjpeobjicdpgaijialfpfcbdnanajk",
+        "https://addons.mozilla.org/en-US/firefox/addon/ins-downloader/",
+        "https://addons.mozilla.org/en-US/firefox/addon/ins-downloader/versions/",
+        "https://github.com/TheKonka/instagram-download-browser-extension/blob/master/LICENSE",
+        "https://github.com/TheKonka/instagram-download-browser-extension/tree/8032a19deabde7c9eafd3c04eb5d0488cebc6467/src/content"
+      ],
+      "cost": "free and open-source",
+      "license": "MIT",
+      "source_type": "open-source",
+      "zh_tw": "Chrome-store-lists-English-only; Firefox-locale-unverified",
+      "zh": {
+        "use": "下載 Instagram 貼文照片、影片、輪播、Reels 與限動。Chrome 版也列出 Threads 媒體支援。",
+        "limits": "同一專案在 Chrome 商店叫 Media Resources Enhancer，在 Firefox 商店叫 Instagram Downloader，Firefox 也有 Android 版。Reels 和限動先用自己的網址測試。Chrome 商店只列英文，Firefox 繁中未確認。"
+      },
+      "en": {
+        "use": "Save Instagram post photos, videos, carousels, Reels and Stories. The Chrome listing also documents Threads media support.",
+        "limits": "The same project is Media Resources Enhancer in Chrome and Instagram Downloader in Firefox, including Firefox for Android. Test your own Reel and Story links. The Chrome store lists English only, and Traditional Chinese on Firefox is unverified."
+      },
+      "category": "download-managers",
+      "evidence": "official-docs-reviewed",
+      "checked_on": "2026-11-14",
+      "runtime_tested": false
+    },
+    {
+      "id": "oss-youwee",
+      "name": "Youwee",
+      "keywords": [
+        "YouTube 下載器",
+        "YouTube 下載",
+        "YouTube 下載外掛",
+        "Facebook 下載器",
+        "Facebook 影片下載",
+        "Instagram 下載器",
+        "Instagram 影片下載",
+        "IG 影片下載",
+        "瀏覽器外掛",
+        "影片下載外掛",
+        "Chrome",
+        "Firefox",
+        "YouTube downloader",
+        "Facebook video downloader",
+        "Instagram video downloader"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "delivery": "extension",
+      "url": "https://github.com/vanloctech/youwee",
+      "download_url": "https://github.com/vanloctech/youwee/releases/latest",
+      "sources": [
+        "https://github.com/vanloctech/youwee/blob/v0.21.0/docs/browser-extension.md",
+        "https://github.com/vanloctech/youwee/releases/tag/v0.21.0",
+        "https://github.com/vanloctech/youwee/blob/v0.21.0/LICENSE"
+      ],
+      "cost": "free and open-source",
+      "license": "MIT",
+      "source_type": "open-source",
+      "zh_tw": "Traditional-Chinese-UI-unverified",
+      "zh": {
+        "use": "把 YouTube、Facebook 或 Instagram 的影片網址從外掛送進 Youwee 桌面程式下載。",
+        "limits": "先安裝並開啟 Youwee 桌面程式。Chrome／Edge 需從 GitHub 下載 ZIP 並以開發人員模式載入，Firefox 可安裝官方簽章 XPI。下載功能免費，選用的雲端 AI 服務可能另計費。繁中介面未確認。"
+      },
+      "en": {
+        "use": "Send a YouTube, Facebook or Instagram video URL from the extension to the Youwee desktop app for download.",
+        "limits": "Install and open the Youwee desktop app first. Chrome/Edge require manually loading the GitHub ZIP in developer mode. Firefox accepts the signed XPI. Downloads are free; optional cloud AI services may cost extra. Traditional Chinese UI is unverified."
+      },
+      "category": "download-managers",
+      "evidence": "official-docs-reviewed",
+      "checked_on": "2026-11-14",
+      "runtime_tested": false
+    },
+    {
+      "id": "oss-yt-dlp",
+      "name": "yt-dlp",
+      "keywords": [
+        "YouTube 下載器",
+        "YouTube 下載",
+        "Facebook 下載器",
+        "Facebook 影片下載",
+        "Instagram 下載器",
+        "Instagram 影片下載",
+        "IG 影片下載",
+        "影片下載",
+        "批次下載",
+        "YouTube downloader",
+        "Facebook video downloader",
+        "Instagram video downloader",
+        "video downloader"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "delivery": "cli",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "download_url": "https://github.com/yt-dlp/yt-dlp/releases/latest",
+      "sources": [
+        "https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md",
+        "https://github.com/yt-dlp/yt-dlp#dependencies",
+        "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.10.26",
+        "https://github.com/yt-dlp/yt-dlp#licensing"
+      ],
+      "cost": "free and open-source",
+      "license": "Unlicense; binary bundles vary",
+      "source_type": "open-source",
+      "zh_tw": "command-line; no-GUI",
+      "zh": {
+        "use": "用命令列下載 YouTube、Facebook 影片與 Reels，以及支援的 Instagram 影片網址。",
+        "limits": "完整 YouTube 支援需要 yt-dlp-ejs 與 JavaScript 執行環境，合併分離影音需 FFmpeg。上游標示 Instagram 整個個人檔案擷取目前故障，單一網址仍受平台限制。"
+      },
+      "en": {
+        "use": "Download YouTube, Facebook videos and Reels, or supported Instagram video URLs from the command line.",
+        "limits": "Full YouTube support needs yt-dlp-ejs and a JavaScript runtime. FFmpeg is needed to merge separate audio and video. Upstream marks Instagram profile extraction as broken, and individual URLs depend on site restrictions."
+      },
+      "category": "download-managers",
+      "evidence": "official-docs-reviewed",
+      "checked_on": "2026-11-14",
+      "runtime_tested": false
     }
   ],
   "checked_on_note": "Dataset update date only; individual product review dates are retained. Third-party workflows remain untested."

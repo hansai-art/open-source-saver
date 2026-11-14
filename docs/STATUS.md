@@ -1,11 +1,11 @@
 # 實作與驗收狀態 / Implementation status
 
-Version: v0.1.0-alpha · Status checked: 2026-10-13 · Dataset updated: 2026-10-13; individual product evidence dates retained
+Version: v0.1.0-alpha · Status checked: 2026-11-14 · Dataset updated: 2026-11-14; individual product evidence dates retained
 
 | 項目 / Item | 狀態 / Status |
 |---|---|
 | Spec、Skill、繁中／英文說明 / Specification, Skill and bilingual docs | 完成 / Complete |
-| 產品資料 / Product snapshot | 204 個候選、54 大類、102 組條件對照 / 204 candidates, 54 categories, 102 conditional mappings |
+| 產品資料 / Product snapshot | 219 個候選、54 大類、105 組條件對照 / 219 candidates, 54 categories, 105 conditional mappings |
 | 文章、目錄與社群 / Research sources | 48 筆、7 語系，含錄影／下載與先前 ArtCraft 官方文件；保留舊 11 篇文章及 7 筆社群紀錄 / 48 sources across 7 language labels, including recording/download and earlier ArtCraft official documents; legacy research retained |
 | 廣域索引 / Broad discovery | 1,346 個去重上游項目、84 個上游分類；全部未逐項查核 / 1,346 unique upstream leads, 84 tags; individually unreviewed |
 | 離線搜尋、手動匯入與報告 / Offline search, manual import and reports | 已實作並以虛構資料驗證 / Implemented, tested with synthetic data |
@@ -126,3 +126,10 @@ O01 is complete: bilingual specification, README links and two GitHub issue temp
 - 依 Hans 指定，首頁十筆節費案例第 9 筆「個人記帳」改為 CompressO；不另外建立推薦排行榜。
 - 付費對照採 Apple Compressor，2026-10-15 官方美國價格買斷 US$49.99；九筆年度費用 US$956.13，首年合計 US$1,006.12。買斷與年度費用分開。首頁「年化」改為「年繳」，計算說明保留月費乘 12 的原基準。
 - 產品資料與雙語目錄新增影片／圖片離線壓縮、平台、AGPL-3.0、官方下載與穩定版 3.0.0（2026-04-06）。本專案未實測，繁中介面未知，保留 Mac 公證與 Linux 相容性限制。
+
+## 2026-11-14 社群影音下載外掛 / Social media download extensions
+
+- 新增 YouTube、Facebook 與 Instagram 的免費外掛、Video DownloadHelper 免費額度及 yt-dlp 命令列選項。 / Added free extensions for YouTube, Facebook and Instagram, Video DownloadHelper’s free quota, and the yt-dlp command-line option.
+- 雙語指南列出商店入口、Youwee 手動安裝方式及各平台限制。查核官方資料，實際下載尚未測試。 / Bilingual guides link to official stores, document Youwee’s manual installation and describe platform limits. Official sources were reviewed. Actual downloads have yet to be tested.
+
+[繁中安裝指南](research/recording-downloads.md#社群影音下載外掛) · [English installation guide](research/recording-downloads.en.md#social-media-download-extensions)

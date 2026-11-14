@@ -9,6 +9,7 @@ Versions and features are snapshots. Recheck downloads, licenses, platforms, and
 - [Recording requirements](#recording-requirements)
 - [Recording boundaries](#recording-boundaries)
 - [Download tools](#download-tools)
+- [Social media download extensions](#social-media-download-extensions)
 - [Varia Traditional Chinese review](#varia-traditional-chinese-review)
 - [Five-minute acceptance check](#five-minute-acceptance-check)
 - [Official sources and exclusions](#official-sources-and-exclusions)
@@ -57,6 +58,21 @@ Old Recordly forks may still say MIT. Review the current upstream AGPL and brand
 Gopeed 2.0.0-beta.3 was published on 2026-09-18 UTC, which is 09-19 in Taiwan. List beta and stable releases separately.
 The current [monkeyWie YouTube extension](https://github.com/monkeyWie/gopeed-extension-youtube) requires Gopeed 2.0; old store summaries do not establish 1.9.3 compatibility.
 The extension's `package.json` declares ISC; record it separately from Gopeed's GPL-3.0. Test an actual video download to verify extension compatibility.
+
+## Social media download extensions
+
+Store listings, project documentation and source were reviewed on 2026-11-14. Installation and pricing reflect that review date. Actual downloads have yet to be tested.
+
+| Task | Candidate | Installation and free scope |
+| --- | --- | --- |
+| YouTube videos, Shorts and audio | **Video Downloader Legal** | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-downloader-legal/). Free and open source with no helper app. Requires access to all sites and may fall back to real-time recording for some videos. Simplified Chinese is listed. |
+| Another Firefox option for YouTube | **Video DownloadHelper** | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-downloadhelper/). Direct files have no quota. Advanced streams start with three free downloads, then one every two hours. V10 needs no helper app. The Chrome edition excludes YouTube. [Free limits](https://help.downloadhelper.net/article/29-non-premium-restrictions) · [Browser differences](https://help.downloadhelper.net/article/9-q-a) |
+| Facebook feed videos, Reels and Watch | **Facebook Video Downloader - HD Reels & MP4** | [Chrome Web Store](https://chromewebstore.google.com/detail/facebook-video-downloader/pecoipmnplfbbdaoohemjkobbhgdbhnm). Use the download control on Facebook. The store describes free, ad-free use and lists Traditional Chinese (Taiwan). Quality depends on the source. |
+| Instagram photos, videos, carousels, Reels and Stories | **Media Resources Enhancer / Instagram Downloader** | [Chrome](https://chromewebstore.google.com/detail/media-resources-enhancer/oejjpeobjicdpgaijialfpfcbdnanajk) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/ins-downloader/). Both listings distribute the same free MIT extension. Look for the download control on the post or video. Trial one Reel and one Story first. Chrome lists English. |
+| One extension for videos on all three sites | **Youwee** | [App and extension downloads](https://github.com/vanloctech/youwee/releases/latest). Install and open the free desktop app first. On Chrome/Edge, unzip the GitHub package and load the folder in extension developer mode. On Firefox, open the signed XPI. [Official setup](https://github.com/vanloctech/youwee/blob/v0.21.0/docs/browser-extension.md) |
+| Command-line video downloads | **yt-dlp** | [Official downloads](https://github.com/yt-dlp/yt-dlp/releases/latest). Try individual video URLs from all three platforms. Full YouTube support requires a JavaScript runtime and yt-dlp-ejs. FFmpeg merges separate audio and video streams. [Dependencies and setup](https://github.com/yt-dlp/yt-dlp#dependencies) |
+
+To back up your own uploads, use [YouTube Studio or Google Takeout](https://support.google.com/youtube/answer/56100?hl=en) or [Meta Accounts Center](https://about.fb.com/news/2023/10/manage-your-information-across-apps/). To trial an extension, download a video you have permission to save and play it back to check the picture and sound.
 
 ## Varia Traditional Chinese review
 

@@ -5,12 +5,12 @@
 **Replace the tools you pay for with suitable free/open-source options, test them on your real work, then decide whether to cancel.**
 
 <!-- catalog-summary:start -->
-**213 candidates · 54 categories · 200 open-source projects · 11 proprietary free-tier/built-in candidates · 2 source-available candidates**
+**219 candidates · 54 categories · 204 open-source projects · 13 proprietary free-tier/built-in candidates · 2 source-available candidates**
 <!-- catalog-summary:end -->
 
 **Also included: 1,346 searchable upstream leads across 84 upstream tags and 48 international research sources.** Upstream leads are unreviewed, may overlap curated products, and are counted separately.
 
-Current catalog: **78 → 204 products (2.62×), 18 → 54 categories (3×), 20 → 102 conditional mappings**. [Method and evidence](docs/RESEARCH.md)
+The catalog grew from an initial **78 products, 18 categories and 20 mappings**. [Method and evidence](docs/RESEARCH.md)
 
 **You do not need to replace everything at once.** Open Source Saver puts common paid tools, free/open-source candidates, Chinese-language status, platform limits and download links together so you can find the one worth testing first.
 
@@ -72,6 +72,7 @@ You do not need to replace ten tools at once. Start with the subscription you us
 | Transcripts / Otter, Descript | noScribe, Vibe, Buzz; Meetily Community for meeting summaries | Check speakers, processing time and exports; transcription is not text-based video editing |
 | Subtitles and audio | Subtitle Edit, Audacity; see the TTS section for speech synthesis | Check timing and model terms; engines may require setup |
 | PDF page operations / parts of Acrobat | PDFsam Basic; PDF24 Creator on Windows | Test splitting/merging separately from text editing; SumatraPDF is primarily a reader |
+| Save videos from YouTube, Facebook or Instagram | [Free extensions and installation](docs/research/recording-downloads.en.md#social-media-download-extensions) | Firefox extensions cover YouTube, and Chrome Web Store options cover Facebook and Instagram. Youwee covers all three. |
 
 These are starting candidates, not a runtime-tested ranking. [Each catalog row](docs/CATALOG.en.md) includes official links, platform, cost scope and limitations.
 
@@ -133,7 +134,7 @@ These are starting candidates, not a runtime-tested ranking. [Each catalog row](
 | [Privacy and security](docs/CATALOG.en.md#privacy-security) | 3 | Cryptomator（桌面版）, ClamAV, Portmaster |
 | [Remote access and device management](docs/CATALOG.en.md#remote-access) | 3 | RustDesk, Apache Guacamole, MeshCentral |
 | [Feeds and reference management](docs/CATALOG.en.md#rss-reference) | 4 | FreshRSS, RSS Guard, Zotero |
-| [Download managers, acceleration and video downloads](docs/CATALOG.en.md#download-managers) | 2 | Varia, Gopeed |
+| [Download managers, acceleration and video downloads](docs/CATALOG.en.md#download-managers) | 8 | Varia, Gopeed, Video Downloader Legal |
 <!-- catalog-categories:end -->
 
 Counts use unique product IDs and one primary category per entry. Platforms, article mentions and forum comments are not extra products. The open-source count includes engines, setup-heavy projects and products that may charge for official binaries; it is **not a count of free one-click downloads**. Pearcleaner has a Commons Clause restriction and paused maintenance, so it is counted as source-available, not open source. Proprietary free tiers retain their limits.
