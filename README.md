@@ -230,6 +230,8 @@ Windows 將 python3 改成 `py -3`。`--include-engines` 可顯示引擎；自�
 
 [Spec](docs/SPEC.zh-TW.md) · [v0.2 優化規劃](docs/OPTIMIZATION.zh-TW.md) · [驗收狀態](docs/STATUS.md)。v0.1.0-alpha 持續擴充中；後續規劃的數量目標不當成已完成。
 
-[MIT License](LICENSE) 適用本專案自製內容；第三方軟體、模型與文章依原條款，見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。作者：Hans 林思翰。
+[MIT License](LICENSE) 適用本專案自製內容；第三方軟體、模型與文章依原條款，見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 主要貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
 
 搜尋關鍵字：開源替代、免費軟體、付費軟體替代、Camtasia Studio 免費替代、Screen Studio 替代、Snagit、CleanShot X、語音輸入、逐字稿、繁體中文、台灣、open source alternatives、free software、Claude Code skill、Codex skill。
