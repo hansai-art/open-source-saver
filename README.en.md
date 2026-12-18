@@ -215,6 +215,6 @@ Dataset updated **2026-10-13**. Obsidian was added as the free first choice for 
 
 [MIT](LICENSE) covers original project content. Third-party software, models and articles retain their own terms: [notices](THIRD_PARTY_NOTICES.md).
 
-**Author** Hans Lin (林思翰), AI director and developer, creator of AITerms.tw and key contributor to Taiwan.md. [About](https://www.techhanlin.tw/about-en/)
+**Author** Hans Lin (林思翰), AI director and developer, creator of AITerms.tw and contributor to Taiwan.md. [About](https://www.techhanlin.tw/about-en/)
 
 Search terms: open source alternatives, free software, Camtasia Studio alternative, Screen Studio alternative, screenshots, voice typing, dictation, Traditional Chinese, Taiwan, Claude Code skill, Codex skill.
